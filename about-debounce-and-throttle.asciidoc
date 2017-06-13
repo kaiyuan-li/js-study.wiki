@@ -1,4 +1,4 @@
-<script source='javascript'>
+
 the definition is very clear from underscore's source code.
 // Returns a function, that, when invoked, will only be triggered at most once
   // during a given window of time. Normally, the throttled function will run
@@ -79,4 +79,3 @@ the definition is very clear from underscore's source code.
     return debounced;
   };
 
-</script>
